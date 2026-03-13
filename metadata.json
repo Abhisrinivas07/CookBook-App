@@ -1,0 +1,5 @@
+{
+  "name": "CookBook App",
+  "description": "A mobile-first recipe discovery app with veg/non-veg categories, cooking durations, and user profiles.",
+  "requestFramePermissions": []
+}
